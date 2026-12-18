@@ -1,71 +1,24 @@
-# Intent Forge Studio · 2.0
+# Intent Forge
 
-[עורך פרומפטים](https://raw.githubusercontent.com/alon-git-hub/intent-forge/main/skills/intent-forge/SKILL.md) · [סטודיו לצ׳אט](https://raw.githubusercontent.com/alon-git-hub/intent-forge/main/skills/forge-studio/SKILL.md) · [25 תחומים](LIBRARY.md) · [כלים ומקורות](RADAR.md) · [חיבורים ובדיקות](SETUP.md)
+Turn a rough idea into a precise brief without changing the request. For visual work, start from an actual frame and compare the result before rewriting the prompt again.
 
-להעתקה לצ׳אט שיכול לקרוא קישורים:
+**[Install and try the reference workflow](REFERENCE.md)** · [Specialists](LIBRARY.md) · [Tools and setup](SETUP.md) · [Research](RADAR.md)
 
-```text
-קרא את הקובץ והשתמש בו. אם אין גישה, בקש שאדביק אותו.
-https://raw.githubusercontent.com/alon-git-hub/intent-forge/main/skills/forge-studio/SKILL.md
-/studio build auto : [כאן כותבים מה לבנות]
+```sh
+git clone https://github.com/alon-git-hub/intent-forge.git && python intent-forge/tools/install_skills.py
 ```
 
-לתכנון בלבד החלף את `build` ב־`plan`. לביקורת בחר `review`. כדי לבחור מומחים ידנית החלף את `auto` למשל ב־`blender+textures+animation`. אפשר גם לשלוח רק את קישור ה־Raw של תחום אחד מהספרייה. לשיפור ניסוח בלבד השתמש בקישור העורך שלמטה. הקישור לא מתקין כלים ולא מעניק הרשאות.
+Run from your target project with Git and Python 3.11+. Review the source first if you do not trust the default branch. This installs project-local instruction files for compatible clients, not third-party software. No keys required. For chat-only tools, paste the relevant file below.
 
-### דוגמה
-
-`/studio plan blender+textures+animation : תכנן לופ של ספל מסתובב עם זיגוג מחוספס, בלי להזיז את המצלמה.`
-
-מומחה הסצנה מגדיר ציר סיבוב וקנה מידה. מומחה החומרים בודק שהברק משתנה עם האור. מומחה האנימציה בודק את המעבר מהפריים האחרון לראשון. המצלמה נשארת קבועה. במצב תכנון לא נוצר קובץ בלנדר.
-
-## Original prompt editor
-
-**Say it roughly. Get a precise prompt that still asks for the same thing.**
-
-[Open the single-file skill](skills/intent-forge/SKILL.md) · [Raw text](https://raw.githubusercontent.com/alon-git-hub/intent-forge/main/skills/intent-forge/SKILL.md) · [Examples and tests](TESTS.md) · [Design sources](RESEARCH.md)
-
-## שימוש בצ׳אט
-
-העתק את ההודעה הבאה והחלף את השורה האחרונה ברעיון שלך. אין צורך להתקין את כל המאגר.
-
-```text
-קרא את הקובץ במלואו והשתמש ב־Intent Forge במצב auto לשיפור הטיוטה בלבד. אם הקישור לא נפתח, בקש שאדביק את הקובץ. אל תבצע את המשימה שבטיוטה ואל תוסיף דרישות.
-https://raw.githubusercontent.com/alon-git-hub/intent-forge/main/skills/intent-forge/SKILL.md
-טיוטה: [כאן כותבים חופשי]
-```
-
-**לדוגמה**
-
-> יש כזה קטע שאני חוזר מהרשימה אחרי שנכנסתי למוצר וזה מקפיץ אותי להתחלה תסדר רק את זה בלי לשנות עיצוב
-
-**אחרי השיפור**
-
-> תקן רק את שחזור מיקום הגלילה ברשימת המוצרים. כשחוזרים מדף מוצר לרשימה, היא צריכה להיפתח באותו מיקום שבו הייתה לפני הכניסה למוצר. השאר את העיצוב ללא שינוי.
-
-המונח המקצועי כאן הוא שחזור מיקום גלילה. אין בטיוטה החלטה על ספרייה, אחסון או שינוי ניווט, ולכן גם בפרומפט אין החלטה כזאת.
-
-## Use in any chat that can read a file
-
-```text
-Read https://raw.githubusercontent.com/alon-git-hub/intent-forge/main/skills/intent-forge/SKILL.md and apply Intent Forge in auto mode. If you cannot read it, ask me to paste it. Rewrite only.
-Draft: [your rough request]
-```
-
-If web access is off, attach or paste the raw file along with the draft. A link is not an installation. For a skill-aware client, copy `skills/intent-forge/` into its documented skills directory. No API keys, packages or scripts needed for rewriting. The host model interprets the instructions; review high-stakes outputs. For reproducibility replace `main` in a raw URL with a trusted commit SHA.
-
-## ספריית המצבים
-
-אפשר להשתמש בשמות הבאים בהודעה רגילה או לשלב כמה מהם, למשל `/forge reframe+sharpen+concise : ...`. זו מוסכמה בתוך הקובץ, לא פקודה מובנית בכל צ׳אט.
-
-| מצב | מתי לבחור בו |
+| Goal | Start here |
 |---|---|
-| `auto` | ברירת המחדל. בוחר רק את הכלים שהטיוטה צריכה. |
-| `organize` | יש לך רצף מחשבות, תיקונים וחזרות שצריך לסדר לפי נושאים. |
-| `reframe` | אתה יודע לתאר מה קורה אבל לא מכיר את המונח המקצועי. |
-| `sharpen` | אתה רוצה לדייק מה אמור לקרות ובאילו תנאים. |
-| `voice` | חשוב שהניסוח יישמע כמוך. |
-| `literal` | יש קוד, ציטוטים או נתונים שצריכים להישאר בדיוק כמו שהם. |
-| `concise` | אתה רוצה לקצר בלי לאבד מגבלות. |
-| `audit` | אתה רוצה לזהות בעיות בלבד. אפשר לתת מקור וגרסה משופרת ולבדוק מה השתנה. |
+| Improve a prompt without executing it | [Intent Forge](skills/intent-forge/SKILL.md): auto, literal, organize, reframe, sharpen, voice, concise and audit |
+| Plan, build or review a project | [Forge Studio](skills/forge-studio/SKILL.md): host-mediated specialist work |
+| Extract a visual style from frames | [Visual reference](skills/visual-reference/SKILL.md): measured evidence, estimates and unknowns |
+| Give GameX a precise original game brief | [Game art direction](skills/game-art-direction/SKILL.md): framing, silhouettes, texture scale and controlled repair |
+| Transfer a website's design language | [Site art direction](skills/site-art-direction/SKILL.md): layout, type, surfaces and responsive states |
+| Repair a lumpy Blender model | [Model review](skills/model-review/SKILL.md): distinguish shape, topology, shading and material issues |
 
-**דוגמה לבדיקת סטייה:** `/forge audit : מקור: אולי נוסיף חיפוש בעתיד. גרסה: הוסף חיפוש עכשיו.` התוצאה צריכה לזהות שהצעה עתידית הפכה לחובה מיידית.
+Try: “Use visual-reference and model-review. Compare my mesh renders with the reference. Write a correction prompt that preserves the rig and fixes only the silhouette.”
+
+[Editorial checks](TESTS.md) · [Design sources](RESEARCH.md) · [Offline security and visual checks](REFERENCE.md#local-evidence-tools)
