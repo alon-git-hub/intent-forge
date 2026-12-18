@@ -80,3 +80,11 @@ Return: התכוונת להעביר את זה לאדם בשם שני או לדח
 Input: Just explain, I mean please only explain why `saveDraft()` runs twice, don't change the code.
 
 Return: Explain why `saveDraft()` runs twice. Do not change the code.
+
+**Scope stress test: examples, exclusions and future choices**
+
+Input: Parse Hebrew logs in a Python service, actually just a simple function. Example: `user=דנה status=OK`. Return JSON. No Flask or FastAPI. No database now, maybe later.
+
+Return: Write a simple Python function that parses Hebrew logs and returns JSON. Example input: `user=דנה status=OK`. Do not use Flask or FastAPI. Leave database integration out for now; it is a possible future option.
+
+Reject a rewrite that requires fields `user` and `status`, forces a JSON object rather than leaving the JSON shape open, bans every web framework, or removes the future option. Check the scope of each noun, not just the presence of its keywords.
