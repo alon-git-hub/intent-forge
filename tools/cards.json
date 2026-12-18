@@ -291,5 +291,25 @@
     ],
     "procedure": "Extract acceptance criteria from the original brief independently of the proposed answer. Include one counterexample and the highest risk preserved behavior. Compare outputs against fixtures, not the author's confidence.",
     "check": "Record actual vs expected, reproduction conditions and untested scope. Reopen final artifacts after export. Block claims of completion when required evidence is missing."
+  },
+  "sound": {
+    "name": "Sound design",
+    "keywords": [
+      "sound",
+      "sound design",
+      "sound effects",
+      "sfx",
+      "foley",
+      "music",
+      "chime",
+      "אפקטים קוליים",
+      "סאונד",
+      "אפקטים",
+      "שמע",
+      "מוזיקה",
+      "פסקול"
+    ],
+    "procedure": "Specify audio assets, duration and sample rate. For local sound generation, draft the command line (e.g. tools/sound.py chime demo.wav) for explicit execution; never trigger or play audio automatically. Combine generated cues with music and SFX using non-destructive tracks.",
+    "check": "Verify WAV header, sample rate, peak amplitude and channel count. Check clipping, duration bounds and no-overwrite behavior on existing files before running."
   }
 }

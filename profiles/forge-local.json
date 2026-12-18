@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "forge-local": {
+      "command": "python",
+      "args": [
+        "tools/studio_server.py"
+      ]
+    }
+  }
+}

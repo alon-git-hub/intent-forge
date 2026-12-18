@@ -27,14 +27,14 @@ Restart and list tools. Expect only `route(brief, select='auto')` and `card(key)
 
 Use the host's server manager and the provider's current instructions. Verify the exact origin, approved account and read scope, list tools, review the schema and try only the fixture below. No bundled tokens, automatic downloads or implicit cloud processing. Denied access means stop. Disconnect and revoke grants when no longer needed.
 
-| Source | Connection | First check |
-|---|---|---|
-| [GitHub](https://github.com/github/github-mcp-server) | `https://api.githubcopilot.com/mcp/` in a compatible client | Read a public README with read-only permissions. |
-| [Figma](https://developers.figma.com/docs/figma-mcp-server/) | `https://mcp.figma.com/mcp` | Inspect a single approved test frame, compare its dimensions. |
-| [Hugging Face](https://huggingface.co/docs/hub/en/agents-mcp) | `https://huggingface.co/mcp` | Search public models, inspect license and revision. No inference or uploads. |
-| [Cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | `https://docs.mcp.cloudflare.com/mcp` | Query public Workers docs, not account logs. |
-| [Playwright](https://github.com/microsoft/playwright-mcp) | Local reviewed release with an isolated profile | Snapshot a local fixture with no real sessions or private files. |
-| [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | Community add-on and matching local bridge on loopback | In an isolated copy inspect scene info. Do not enable arbitrary Python for inspection. If tools cannot be restricted, use a manual export. |
+| Source | Connection | Requirements | First check |
+|---|---|---|---|
+| [GitHub](https://github.com/github/github-mcp-server) | Remote HTTP: `https://api.githubcopilot.com/mcp/` (or local Docker `ghcr.io/github/github-mcp-server`) | MCP client with HTTP transport (VS Code 1.101+, Claude, Cursor) or Docker; OAuth or fine-grained GitHub PAT with read-only repo scope. | Read a public repository README (e.g. `github/github-mcp-server`) via `get_file_contents` or `search_repositories` with read-only permissions. |
+| [Figma](https://developers.figma.com/docs/figma-mcp-server/) | Remote HTTP: `https://mcp.figma.com/mcp` | MCP host supporting HTTP transport; Figma OAuth authorization or Personal Access Token with file read permissions (`files:read`, `file_variables:read`). | Inspect a single approved test frame (`get_file`), comparing component dimensions or variables without write access. |
+| [Hugging Face](https://huggingface.co/docs/hub/en/agents-mcp) | Remote HTTP: `https://huggingface.co/mcp` (or local stdio `npx @llmindset/hf-mcp-server`) | HTTP-compatible MCP client or Node.js runtime for stdio; optional `HF_TOKEN` for rate limits / private models. | Search public Hub models/datasets, inspect license and commit revision tag. No inference, training, or asset uploads. |
+| [Cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | Remote HTTP: `https://docs.mcp.cloudflare.com/mcp` (Docs) or `https://mcp.cloudflare.com/mcp` (API) | HTTP transport; zero authentication required for `docs.mcp.cloudflare.com`, or Cloudflare API token for `mcp.cloudflare.com`. | Query public Workers and platform documentation via `https://docs.mcp.cloudflare.com/mcp`. Do not query private account logs or modify settings. |
+| [Playwright](https://github.com/microsoft/playwright-mcp) | Local stdio: `npx @playwright/mcp@latest --isolated` | Node.js 20+ runtime; `@playwright/mcp` package via npx; local browser binary. | Snapshot a local HTML fixture (`file:///path/to/fixture.html`) or public demo (`https://demo.playwright.dev/todomvc`) with `--isolated` profile; no saved sessions or private files. |
+| [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) | Local loopback socket + stdio bridge: Blender add-on on `127.0.0.1` + `mcp-for-blender` bridge | Blender 3.3+ / 4.x running locally with `mcp-for-blender` add-on enabled; Python environment with PyPI package `mcp-for-blender`. | Open a copy of a test scene on loopback, call `get_scene_info` to inspect mesh counts and scene structure. Keep arbitrary Python (`execute_script`) disabled/unassigned during smoke inspection. |
 
 ### Design and media adapters
 

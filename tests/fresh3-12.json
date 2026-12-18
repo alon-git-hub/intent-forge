@@ -1,0 +1,14 @@
+[
+  {"brief": "תמלל את הראיון הזה לטקסט", "expected": ["asr"]},
+  {"brief": "תכין טקסטורה של עץ ישן עם סדקים", "expected": ["textures"]},
+  {"brief": "תייצר קריינות בעברית להודעת פתיחה", "expected": ["speech"]},
+  {"brief": "תבדוק את האתר מבחינת אבטחה ופרטיות", "expected": ["security"]},
+  {"brief": "תכין מצגת עם תרשים עוגה", "expected": ["charts"]},
+  {"brief": "תבנה סצנה בתלת מימד של חדר עבודה", "expected": ["blender"]},
+  {"brief": "Create a short whoosh sound for the menu", "expected": ["sound"]},
+  {"brief": "Write a Figma component spec for the pricing card", "expected": ["figma"]},
+  {"brief": "Export the model as GLB for a WebGL viewer", "expected": ["web3d"]},
+  {"brief": "Build the rig with IK for the character arms", "expected": ["rig"]},
+  {"brief": "Set up a stdio MCP server exposing two tools", "expected": ["mcp"]},
+  {"brief": "Add a hover micro-interaction to the cards", "expected": ["motion"]}
+]

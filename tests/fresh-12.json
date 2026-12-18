@@ -1,0 +1,14 @@
+[
+  {"brief": "תייצר אפקט של נקישה קצרה ללחיצה על כפתור", "expected": ["sound"]},
+  {"brief": "תכין כרזת פוסטר לאירוע סגור עם כותרת גדולה", "expected": ["graphics"]},
+  {"brief": "תסכם את הכתוביות מקובץ הווידאו הזה לטקסט", "expected": ["asr"]},
+  {"brief": "בלי בדיקות אוטומטיות, רק סקריפט קצר שממיין קבצים לפי תאריך", "expected": ["code"]},
+  {"brief": "תגדיר קיפריימים ללופ נשימה של הדמות", "expected": ["animation"]},
+  {"brief": "תשווה בין שני מודלי שפה בקוד פתוח לפי רישיון וגודל", "expected": ["ai"]},
+  {"brief": "Write a small Python script that renames photos by their date", "expected": ["code"]},
+  {"brief": "Add ARIA labels and visible keyboard focus states to the signup form", "expected": ["access"]},
+  {"brief": "Build a Three.js viewer that loads a GLB model in the browser", "expected": ["web3d"]},
+  {"brief": "Fix the lighting in the scene and render a still frame", "expected": ["render"]},
+  {"brief": "Transcribe this interview recording into plain text", "expected": ["asr"]},
+  {"brief": "Design a dashboard with Hebrew fonts and a bar chart", "expected": ["charts", "type", "ui"]}
+]

@@ -1,0 +1,14 @@
+[
+  {"brief": "צריך מוזיקת רקע קצרה לפתיח של הסרטון", "expected": ["sound"]},
+  {"brief": "תבדוק שהטופס נגיש לקורא מסך", "expected": ["access"]},
+  {"brief": "תכין מודל של כיסא עם מעט פוליגונים", "expected": ["blender"]},
+  {"brief": "תצייר את הטמפרטורה לאורך הזמן כגרף קו", "expected": ["charts"]},
+  {"brief": "תייצר תמונת רקע של יער ערפילי", "expected": ["image"]},
+  {"brief": "תבנה עמוד נחיתה עם כפתור קריאה לפעולה", "expected": ["ui"]},
+  {"brief": "Add a fade-in transition when the modal opens", "expected": ["motion"]},
+  {"brief": "Generate a seamless rusty metal texture map", "expected": ["textures"]},
+  {"brief": "Convert the recording into subtitles", "expected": ["asr"]},
+  {"brief": "Review the repository for leaked credentials", "expected": ["security"]},
+  {"brief": "Write a unit test for the price parser", "expected": ["qa"]},
+  {"brief": "Set up an MCP server with stdio transport", "expected": ["mcp"]}
+]

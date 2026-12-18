@@ -1,0 +1,14 @@
+[
+  {"brief": "תכין מערכת טיפוגרפית למותג: פונט לכותרות, פונט לגוף, והיררכיה בעברית עם מרווחי שורה", "expected": ["type"]},
+  {"brief": "יש לי הקלטה של שיחת זום באורך שעה וחצי, אני צריך תמלול מסודר עם הפרדה בין הדוברים", "expected": ["asr"]},
+  {"brief": "צריך קריינות בעברית לסרטון הסבר של ארבעים שנייה, טון רגוע ולא פרסומי", "expected": ["speech"]},
+  {"brief": "תעבור על דף התשלום שלי מבחינת נגישות: ניגודיות, ניווט במקלדת ותוויות לשדות", "expected": ["access"]},
+  {"brief": "תמצא לי מחקרים מקוריים על שינה אצל מתבגרים ותן קישורים לפסקאות הרלוונטיות", "expected": ["search"]},
+  {"brief": "אני צריך אפקט סאונד של דלת נטרקת וצעדים על חצץ לסרטון משחק", "expected": ["sound"]},
+  {"brief": "Cut a thirty second vertical clip from this interview and add burned-in captions", "expected": ["video"]},
+  {"brief": "Sketch a weekly sales dashboard by region with one line chart and one stacked bar chart", "expected": ["charts"]},
+  {"brief": "Write the smallest possible Python function that parses this CSV without pandas", "expected": ["code"]},
+  {"brief": "Before I commit, check this MCP server config for leaked tokens and overbroad scopes", "expected": ["security"]},
+  {"brief": "I need a six second looping turntable animation of a product for a web page", "expected": ["animation", "web3d"]},
+  {"brief": "הפוסטר יוצא שטוח מדי, תעזור לי עם היררכיה חזותית וקונטרסט בין הכותרת לתמונה", "expected": ["graphics"]}
+]

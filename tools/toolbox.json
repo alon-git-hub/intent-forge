@@ -1,0 +1,656 @@
+{
+  "blender": [
+    {
+      "name": "Blender 3D Creation Suite",
+      "category": "blender",
+      "type": "program",
+      "official_url": "https://www.blender.org",
+      "command": "blender --background scene.blend --python script.py",
+      "requirements": "Blender 4.0+, OpenGL 4.3+ capable GPU",
+      "description": "Open-source 3D modeling, rigging, animation, rendering, and compositing suite.",
+      "origin": "external"
+    },
+    {
+      "name": "MCP for Blender",
+      "category": "blender",
+      "type": "mcp",
+      "official_url": "https://github.com/ahujasid/mcp-for-blender",
+      "command": "uvx mcp-for-blender",
+      "requirements": "uv and Blender 3.3+ with the MCP for Blender add-on enabled; the add-on socket has no authentication, so bind it to localhost only",
+      "description": "Model Context Protocol server that drives a local Blender session for scene inspection and edits. Formerly packaged as blender-mcp.",
+      "origin": "external"
+    }
+  ],
+  "textures": [
+    {
+      "name": "Polyhaven Assets CLI",
+      "category": "textures",
+      "type": "cli",
+      "official_url": "https://polyhaven.com",
+      "command": "polyhaven-cli download --category textures --output ./materials",
+      "requirements": "Python 3.9+, internet access for asset downloads",
+      "description": "Public asset library for CC0 PBR materials, HDRIs, and texture maps.",
+      "origin": "external"
+    },
+    {
+      "name": "MaterialX SDK",
+      "category": "textures",
+      "type": "program",
+      "official_url": "https://materialx.org",
+      "command": "materialx_view --material shader.mtlx",
+      "requirements": "MaterialX SDK 1.38+",
+      "description": "Open standard for transfer of rich material definitions across renderers and pipelines.",
+      "origin": "external"
+    }
+  ],
+  "geometry": [
+    {
+      "name": "Blender Geometry Nodes",
+      "category": "geometry",
+      "type": "program",
+      "official_url": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/index.html",
+      "command": "blender --background scene.blend --python process_geonodes.py",
+      "requirements": "Blender 3.3+",
+      "description": "Procedural geometry generation and node-based mesh modification engine.",
+      "origin": "external"
+    },
+    {
+      "name": "Houdini Engine CLI",
+      "category": "geometry",
+      "type": "cli",
+      "official_url": "https://www.sidefx.com/products/houdini-engine",
+      "command": "heproc input.hip --output mesh.obj",
+      "requirements": "SideFX Houdini Engine license, Python 3.9+",
+      "description": "Procedural geometry processor and asset baker.",
+      "origin": "external"
+    }
+  ],
+  "rig": [
+    {
+      "name": "Rigify Rigging System",
+      "category": "rig",
+      "type": "program",
+      "official_url": "https://docs.blender.org/manual/en/latest/addons/rigify/index.html",
+      "command": "blender --background character.blend --python generate_rig.py",
+      "requirements": "Blender 3.0+ with Rigify add-on enabled",
+      "description": "Modular armature generation and rigging framework for character animation.",
+      "origin": "external"
+    },
+    {
+      "name": "AccuRig CLI",
+      "category": "rig",
+      "type": "program",
+      "official_url": "https://www.actorcore.reallusion.com/auto-rig/accurig",
+      "command": "accurig --input model.obj --output rigged.fbx",
+      "requirements": "Windows 10/11 or macOS, OpenGL graphics driver",
+      "description": "Auto-rigging tool for humanoid 3D mesh models.",
+      "origin": "external"
+    }
+  ],
+  "animation": [
+    {
+      "name": "Blender Animation Engine",
+      "category": "animation",
+      "type": "program",
+      "official_url": "https://www.blender.org",
+      "command": "blender --background anim.blend --render-anim -o //render/frame_###",
+      "requirements": "Blender 4.0+, FFmpeg for video compilation",
+      "description": "3D keyframe curve editing, motion path analysis, and armature pose generation.",
+      "origin": "external"
+    },
+    {
+      "name": "OpenToonz CLI",
+      "category": "animation",
+      "type": "program",
+      "official_url": "https://opentoonz.github.io/e/",
+      "command": "opentoonz --batch project.tnz",
+      "requirements": "OpenToonz 1.6+, C++ runtime",
+      "description": "Open-source 2D animation production software for vector and raster animation.",
+      "origin": "external"
+    }
+  ],
+  "render": [
+    {
+      "name": "Cycles Path Tracer",
+      "category": "render",
+      "type": "program",
+      "official_url": "https://www.cycles-renderer.org",
+      "command": "blender -b scene.blend -E CYCLES -f 1 -o //render_###",
+      "requirements": "NVIDIA CUDA / OptiX or AMD HIP compatible GPU",
+      "description": "Physically based path tracer renderer built into Blender.",
+      "origin": "external"
+    },
+    {
+      "name": "LuxCoreRender",
+      "category": "render",
+      "type": "program",
+      "official_url": "https://luxcorerender.org",
+      "command": "luxcoreui scene.lux",
+      "requirements": "OpenCL 1.2+ or C++ CPU renderer",
+      "description": "Open-source physically based unbiased render engine.",
+      "origin": "external"
+    }
+  ],
+  "web3d": [
+    {
+      "name": "Three.js Engine",
+      "category": "web3d",
+      "type": "program",
+      "official_url": "https://threejs.org",
+      "command": "npx vite build",
+      "requirements": "Node.js 18+, WebGL 2.0 browser environment",
+      "description": "Cross-browser JavaScript 3D library and WebGL rendering engine.",
+      "origin": "external"
+    },
+    {
+      "name": "glTF-Transform CLI",
+      "category": "web3d",
+      "type": "cli",
+      "official_url": "https://gltf-transform.dev",
+      "command": "npx @gltf-transform/cli optimize input.glb output.glb --weld --draco",
+      "requirements": "Node.js 18+",
+      "description": "Command-line tool and SDK for inspecting and optimizing 3D WebGL assets (glTF/GLB).",
+      "origin": "external"
+    }
+  ],
+  "ui": [
+    {
+      "name": "Storybook",
+      "category": "ui",
+      "type": "program",
+      "official_url": "https://storybook.js.org",
+      "command": "npx storybook@latest init",
+      "requirements": "Node.js 18+, React/Vue/Svelte framework",
+      "description": "Frontend workshop for building and testing UI components in isolation.",
+      "origin": "external"
+    },
+    {
+      "name": "Tailwind CSS CLI",
+      "category": "ui",
+      "type": "cli",
+      "official_url": "https://tailwindcss.com",
+      "command": "npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+      "requirements": "Node.js 16+",
+      "description": "Utility-first CSS framework and design token compilation system.",
+      "origin": "external"
+    }
+  ],
+  "type": [
+    {
+      "name": "HarfBuzz CLI",
+      "category": "type",
+      "type": "cli",
+      "official_url": "https://harfbuzz.github.io",
+      "command": "hb-shape font.ttf 'שלום עולם' --direction=rtl",
+      "requirements": "HarfBuzz CLI tools, C++ runtime",
+      "description": "Open-source text shaping engine supporting complex scripts and bi-directional text (RTL/LTR).",
+      "origin": "external"
+    },
+    {
+      "name": "FontForge CLI",
+      "category": "type",
+      "type": "program",
+      "official_url": "https://fontforge.org",
+      "command": "fontforge -script convert.pe input.otf output.woff2",
+      "requirements": "FontForge CLI, Python 3.8+",
+      "description": "Outline font editor and font format conversion suite.",
+      "origin": "external"
+    }
+  ],
+  "access": [
+    {
+      "name": "axe-core CLI",
+      "category": "access",
+      "type": "cli",
+      "official_url": "https://www.deque.com/axe",
+      "command": "npx @axe-core/cli https://localhost:3000",
+      "requirements": "Node.js 18+, headless browser (Chromium)",
+      "description": "Automated accessibility testing engine for Web Content Accessibility Guidelines (WCAG).",
+      "origin": "external"
+    },
+    {
+      "name": "Pa11y CLI",
+      "category": "access",
+      "type": "cli",
+      "official_url": "https://pa11y.org",
+      "command": "npx pa11y https://localhost:3000 --standard WCAG2AA",
+      "requirements": "Node.js 18+, Puppeteer",
+      "description": "Accessibility monitoring tool that runs automated tests against WCAG standards.",
+      "origin": "external"
+    }
+  ],
+  "graphics": [
+    {
+      "name": "Inkscape CLI",
+      "category": "graphics",
+      "type": "program",
+      "official_url": "https://inkscape.org",
+      "command": "inkscape input.svg --export-type=png --export-filename=output.png",
+      "requirements": "Inkscape 1.2+, Cairo graphics library",
+      "description": "Professional open-source vector graphics editor and SVG processing tool.",
+      "origin": "external"
+    },
+    {
+      "name": "ImageMagick CLI",
+      "category": "graphics",
+      "type": "cli",
+      "official_url": "https://imagemagick.org",
+      "command": "magick input.png -resize 1920x1080 output.webp",
+      "requirements": "ImageMagick 7.0+",
+      "description": "Bitmap image creation, editing, rasterization, and conversion toolset.",
+      "origin": "external"
+    }
+  ],
+  "motion": [
+    {
+      "name": "GSAP Motion Engine",
+      "category": "motion",
+      "type": "program",
+      "official_url": "https://gsap.com",
+      "command": "npm install gsap",
+      "requirements": "Node.js or browser JavaScript runtime",
+      "description": "High-performance JavaScript UI motion and timeline animation engine.",
+      "origin": "external"
+    },
+    {
+      "name": "Lottie-web CLI",
+      "category": "motion",
+      "type": "cli",
+      "official_url": "https://airbnb.io/lottie",
+      "command": "npx lottie-cli input.json --output render.gif",
+      "requirements": "Node.js 18+, Canvas dependency",
+      "description": "Vector animation rendering library for web and mobile using Bodymovin JSON exports.",
+      "origin": "external"
+    }
+  ],
+  "figma": [
+    {
+      "name": "Figma REST API",
+      "category": "figma",
+      "type": "program",
+      "official_url": "https://www.figma.com/developers/api",
+      "command": "curl -H 'X-Figma-Token: $FIGMA_TOKEN' https://api.figma.com/v1/files/$FILE_KEY",
+      "requirements": "Figma Personal Access Token, cURL / HTTP client",
+      "description": "Official API for querying design tokens, components, assets, and frames from Figma files.",
+      "origin": "external"
+    },
+    {
+      "name": "Figma MCP server",
+      "category": "figma",
+      "type": "mcp",
+      "official_url": "https://developers.figma.com/docs/figma-mcp-server/",
+      "command": "remote MCP endpoint https://mcp.figma.com/mcp",
+      "requirements": "MCP client with remote HTTP support and Figma authorisation; grant the smallest file scope you need",
+      "description": "Official Figma server that exposes design context, layers and styles to an MCP client. Needs an approved account, so it is not an offline tool.",
+      "origin": "external"
+    }
+  ],
+  "charts": [
+    {
+      "name": "Vega CLI",
+      "category": "charts",
+      "type": "cli",
+      "official_url": "https://vega.github.io/vega",
+      "command": "npx vega-cli -spec chart.vg.json -svg output.svg",
+      "requirements": "Node.js 18+, canvas dependencies",
+      "description": "Declarative visualization grammar for creating, saving, and sharing interactive data visualizations.",
+      "origin": "external"
+    },
+    {
+      "name": "Plotly.py Engine",
+      "category": "charts",
+      "type": "program",
+      "official_url": "https://plotly.com/python",
+      "command": "python3 -c 'import plotly.express as px; fig=px.bar(x=[\"A\",\"B\"], y=[1,2]); fig.write_image(\"chart.png\")'",
+      "requirements": "Python 3.9+, kaleido, pandas",
+      "description": "Interactive graphing library for data visualization in Python and JavaScript.",
+      "origin": "external"
+    }
+  ],
+  "search": [
+    {
+      "name": "Obscura",
+      "category": "search",
+      "type": "mcp",
+      "official_url": "https://github.com/h4ckf0r0day/obscura",
+      "command": "obscura mcp",
+      "requirements": "Rust toolchain or a release build; build and review the binary yourself before use",
+      "description": "Open-source headless browser for agent page reading, with an MCP mode. Cloudflare used it as a starting point for its own agent browser.",
+      "origin": "external"
+    },
+    {
+      "name": "SearXNG Engine",
+      "category": "search",
+      "type": "program",
+      "official_url": "https://docs.searxng.org",
+      "command": "docker run -d -p 8080:8080 searxng/searxng",
+      "requirements": "Docker / Python 3.10+",
+      "description": "Open-source privacy-respecting metasearch engine combining multiple search engines.",
+      "origin": "external"
+    }
+  ],
+  "ai": [
+    {
+      "name": "Ollama Local LLM Runner",
+      "category": "ai",
+      "type": "program",
+      "official_url": "https://ollama.com",
+      "command": "ollama run llama3",
+      "requirements": "Ollama runtime, 8GB+ RAM (16GB+ recommended for 7B+ models)",
+      "description": "Local LLM runner for serving, managing, and evaluating open weights models offline.",
+      "origin": "external"
+    },
+    {
+      "name": "Hugging Face CLI",
+      "category": "ai",
+      "type": "cli",
+      "official_url": "https://huggingface.co/docs/huggingface_hub/guides/cli",
+      "command": "huggingface-cli download meta-llama/Llama-3.2-1B",
+      "requirements": "Python 3.9+, huggingface_hub package",
+      "description": "Command-line tool to download, inspect, and evaluate open models and datasets from Hugging Face Hub.",
+      "origin": "external"
+    }
+  ],
+  "asr": [
+    {
+      "name": "OpenAI Whisper CLI",
+      "category": "asr",
+      "type": "cli",
+      "official_url": "https://github.com/openai/whisper",
+      "command": "whisper audio.wav --model medium --output_format txt",
+      "requirements": "Python 3.9+, ffmpeg, PyTorch",
+      "description": "Robust speech recognition and audio transcription model operating locally.",
+      "origin": "external"
+    },
+    {
+      "name": "whisper.cpp Engine",
+      "category": "asr",
+      "type": "program",
+      "official_url": "https://github.com/ggerganov/whisper.cpp",
+      "command": "./main -m models/ggml-base.en.bin -f audio.wav",
+      "requirements": "C/C++ compiler, GGML quantization weights",
+      "description": "High-performance C/C++ port of OpenAI Whisper speech-to-text without Python overhead.",
+      "origin": "external"
+    }
+  ],
+  "speech": [
+    {
+      "name": "Piper TTS Engine",
+      "category": "speech",
+      "type": "program",
+      "official_url": "https://github.com/rhasspy/piper",
+      "command": "echo 'Hello world' | piper --model en_US-lessac-medium --output_file output.wav",
+      "requirements": "Piper executable, ONNX runtime, ONNX model file",
+      "description": "Fast local neural text-to-speech system optimized for low latency and edge devices.",
+      "origin": "external"
+    },
+    {
+      "name": "Coqui TTS Engine",
+      "category": "speech",
+      "type": "program",
+      "official_url": "https://github.com/coqui-ai/TTS",
+      "command": "tts --text 'Hello world' --out_path output.wav",
+      "requirements": "Python 3.9+, PyTorch",
+      "description": "Deep learning toolkit for Text-to-Speech synthesis with voice cloning capabilities.",
+      "origin": "external"
+    }
+  ],
+  "image": [
+    {
+      "name": "ComfyUI Engine",
+      "category": "image",
+      "type": "program",
+      "official_url": "https://github.com/comfyanonymous/ComfyUI",
+      "command": "python main.py --listen --port 8188",
+      "requirements": "Python 3.10+, PyTorch, CUDA / MPS enabled GPU",
+      "description": "Modular node-based GUI and backend API for Stable Diffusion and Flux image generation workflows.",
+      "origin": "external"
+    },
+    {
+      "name": "Hugging Face Diffusers CLI",
+      "category": "image",
+      "type": "cli",
+      "official_url": "https://github.com/huggingface/diffusers",
+      "command": "python -c 'from diffusers import DiffusionPipeline; pipe = DiffusionPipeline.from_pretrained(\"runwayml/stable-diffusion-v1-5\"); pipe(\"prompt\").images[0].save(\"out.png\")'",
+      "requirements": "Python 3.10+, PyTorch, diffusers, transformers",
+      "description": "Hugging Face library for state-of-the-art diffusion models for image and audio generation.",
+      "origin": "external"
+    }
+  ],
+  "video": [
+    {
+      "name": "FFmpeg CLI",
+      "category": "video",
+      "type": "cli",
+      "official_url": "https://ffmpeg.org",
+      "command": "ffmpeg -i input.mp4 -c:v libx264 -crf 23 -c:a aac output.mp4",
+      "requirements": "FFmpeg CLI binary",
+      "description": "Complete cross-platform solution to record, convert, edit, and stream audio and video.",
+      "origin": "external"
+    },
+    {
+      "name": "MoviePy Framework",
+      "category": "video",
+      "type": "program",
+      "official_url": "https://zulko.github.io/moviepy",
+      "command": "python -c 'from moviepy.editor import VideoFileClip; clip = VideoFileClip(\"in.mp4\"); clip.write_videofile(\"out.mp4\")'",
+      "requirements": "Python 3.8+, ImageMagick, FFmpeg",
+      "description": "Python library for scriptable video editing, composition, and processing.",
+      "origin": "external"
+    }
+  ],
+  "code": [
+    {
+      "name": "Ruff Linter & Formatter",
+      "category": "code",
+      "type": "cli",
+      "official_url": "https://docs.astral.sh/ruff",
+      "command": "ruff check .",
+      "requirements": "Python 3.7+ or standalone Rust binary",
+      "description": "Extremely fast Python linter and code formatter written in Rust.",
+      "origin": "external"
+    },
+    {
+      "name": "Pytest Framework",
+      "category": "code",
+      "type": "cli",
+      "official_url": "https://docs.pytest.org",
+      "command": "pytest -v tests/",
+      "requirements": "Python 3.8+",
+      "description": "Testing framework for Python code with simple assertion mechanisms and fixture support.",
+      "origin": "external"
+    }
+  ],
+  "compat": [
+    {
+      "name": "Can I Use CLI",
+      "category": "compat",
+      "type": "cli",
+      "official_url": "https://caniuse.com",
+      "command": "npx caniuse-cmd CSS3 Grid",
+      "requirements": "Node.js 16+",
+      "description": "Compatibility tables for support of Web standards on desktop and mobile browsers.",
+      "origin": "external"
+    },
+    {
+      "name": "Browserslist CLI",
+      "category": "compat",
+      "type": "cli",
+      "official_url": "https://github.com/browserslist/browserslist",
+      "command": "npx browserslist",
+      "requirements": "Node.js 16+",
+      "description": "Target browser query tool used by Babel, Autoprefixer, and Webpack for compatibility targeting.",
+      "origin": "external"
+    }
+  ],
+  "security": [
+    {
+      "name": "Semgrep Security Engine",
+      "category": "security",
+      "type": "cli",
+      "official_url": "https://semgrep.dev",
+      "command": "semgrep --config=auto .",
+      "requirements": "Python 3.8+ or Docker",
+      "description": "Fast static analysis engine for finding code vulnerabilities and enforcing code standards.",
+      "origin": "external"
+    },
+    {
+      "name": "Bandit Python Linter",
+      "category": "security",
+      "type": "cli",
+      "official_url": "https://bandit.readthedocs.io",
+      "command": "bandit -r src/",
+      "requirements": "Python 3.8+",
+      "description": "Security linter for Python designed to find common security issues in code.",
+      "origin": "external"
+    }
+  ],
+  "mcp": [
+    {
+      "name": "MCP Inspector",
+      "category": "mcp",
+      "type": "program",
+      "official_url": "https://modelcontextprotocol.io",
+      "command": "npx @modelcontextprotocol/inspector node server.js",
+      "requirements": "Node.js 18+ or Python 3.10+",
+      "description": "Official Model Context Protocol development, testing, and debugging suite.",
+      "origin": "external"
+    },
+    {
+      "name": "FastMCP SDK",
+      "category": "mcp",
+      "type": "program",
+      "official_url": "https://github.com/jlowin/fastmcp",
+      "command": "fastmcp run server.py",
+      "requirements": "Python 3.10+, fastmcp package",
+      "description": "High-level framework for building Model Context Protocol servers in Python.",
+      "origin": "external"
+    }
+  ],
+  "qa": [
+    {
+      "name": "Playwright Testing Framework",
+      "category": "qa",
+      "type": "cli",
+      "official_url": "https://playwright.dev",
+      "command": "npx playwright test",
+      "requirements": "Node.js 18+, browser binaries (Chromium, Firefox, WebKit)",
+      "description": "End-to-end testing framework for modern web applications across desktop and mobile.",
+      "origin": "external"
+    },
+    {
+      "name": "Vitest Framework",
+      "category": "qa",
+      "type": "cli",
+      "official_url": "https://vitest.dev",
+      "command": "npx vitest run",
+      "requirements": "Node.js 18+, Vite",
+      "description": "Blazing fast unit test framework powered by Vite.",
+      "origin": "external"
+    }
+  ],
+  "sound": [
+    {
+      "name": "SoX Audio Engine",
+      "category": "sound",
+      "type": "cli",
+      "official_url": "https://sourceforge.net/projects/sox",
+      "command": "sox input.wav output.mp3 pitch 100",
+      "requirements": "SoX binary, libmad / LAME for MP3 support",
+      "description": "Cross-platform audio processing CLI tool for converting and applying audio effects.",
+      "origin": "external"
+    }
+  ],
+  "builtin": [
+    {
+      "name": "forge.py router",
+      "category": "builtin",
+      "type": "python",
+      "origin": "builtin",
+      "path": "tools/forge.py",
+      "command": "python tools/forge.py \"<brief>\"",
+      "requirements": "Python 3.8+ standard library only",
+      "description": "Offline routing from a brief to specialist IDs. Never executes the brief."
+    },
+    {
+      "name": "benchmark.py",
+      "category": "builtin",
+      "type": "python",
+      "origin": "builtin",
+      "path": "tools/benchmark.py",
+      "command": "python tools/benchmark.py --baseline ../forge-lab/tools/forge.py",
+      "requirements": "Python 3.8+",
+      "description": "Exact-set routing benchmark against frozen case files and an optional baseline router."
+    },
+    {
+      "name": "studio_server.py",
+      "category": "builtin",
+      "type": "mcp",
+      "origin": "builtin",
+      "path": "tools/studio_server.py",
+      "command": "python tools/studio_server.py",
+      "requirements": "Python 3.10+ and the mcp package for the client side",
+      "description": "Local MCP server exposing route, card, find_tools and make_sound over stdio."
+    },
+    {
+      "name": "sound.py",
+      "category": "builtin",
+      "type": "python",
+      "origin": "builtin",
+      "path": "tools/sound.py",
+      "command": "python tools/sound.py chime out.wav",
+      "requirements": "Python 3.8+ standard library only",
+      "description": "Deterministic WAV cue presets, capped at one second."
+    },
+    {
+      "name": "doctor.py",
+      "category": "builtin",
+      "type": "python",
+      "origin": "builtin",
+      "path": "tools/doctor.py",
+      "command": "python tools/doctor.py --json",
+      "requirements": "Python 3.8+",
+      "description": "Reports which documented external programs and MCP packages are actually present. Changes nothing."
+    },
+    {
+      "name": "toolbox.py",
+      "category": "builtin",
+      "type": "python",
+      "origin": "builtin",
+      "path": "tools/toolbox.py",
+      "command": "python tools/toolbox.py --list",
+      "requirements": "Python 3.8+",
+      "description": "Offline lookup of documented external tools with official links and requirements."
+    },
+    {
+      "name": "check_integration.py",
+      "category": "builtin",
+      "type": "python",
+      "origin": "builtin",
+      "path": "tools/check_integration.py",
+      "command": "python tools/check_integration.py",
+      "requirements": "Python 3.8+, mcp package for the WAV round trip",
+      "description": "End-to-end check: profile wiring, specialist parity, real WAV over MCP, guides, docs language and secrets."
+    },
+    {
+      "name": "check_package.py",
+      "category": "builtin",
+      "type": "python",
+      "origin": "builtin",
+      "path": "tools/check_package.py",
+      "command": "python tools/check_package.py",
+      "requirements": "Python 3.8+",
+      "description": "Validates plugin manifest, agent and skill front matter, card parity and internal links."
+    },
+    {
+      "name": "privacy_check.py",
+      "category": "builtin",
+      "type": "python",
+      "origin": "builtin",
+      "path": "tools/privacy_check.py",
+      "command": "python tools/privacy_check.py --history",
+      "requirements": "Python 3.8+",
+      "description": "Scans tracked files and commit metadata for keys and personal addresses without printing values."
+    }
+  ]
+}

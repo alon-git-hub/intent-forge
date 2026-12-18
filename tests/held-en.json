@@ -1,0 +1,119 @@
+[
+  {
+    "brief": "Develop a web dashboard interface with interactive charts for financial data analysis.",
+    "expected": [
+      "charts",
+      "ui"
+    ]
+  },
+  {
+    "brief": "Design a web dashboard interface for system stats, but without any charts or graphs.",
+    "expected": [
+      "ui"
+    ]
+  },
+  {
+    "brief": "Write code for user authentication. Do not include security testing or vulnerability scanning.",
+    "expected": [
+      "code"
+    ]
+  },
+  {
+    "brief": "I need 3D character rigging for our game model. Actually, scratch that, I don't need rigging—just set up the lighting and render.",
+    "expected": [
+      "render"
+    ]
+  },
+  {
+    "brief": "Generate an image using Stable Diffusion. No wait, scratch that—transcribe this audio file using Whisper instead.",
+    "expected": [
+      "asr"
+    ]
+  },
+  {
+    "brief": "Design a poster illustration with the main headline \"Advanced Python Code and AI Models\".",
+    "expected": [
+      "graphics"
+    ]
+  },
+  {
+    "brief": "We need a frontend developer to build an \"interface\" and \"dashboard\" for our telemetry app.",
+    "expected": [
+      "ui"
+    ]
+  },
+  {
+    "brief": "Write a script to automate our `testing` pipeline and `verification` workflows.",
+    "expected": [
+      "qa"
+    ]
+  },
+  {
+    "brief": "Calculate the winding resistance and thermal limits of a motor armature in electrical engineering.",
+    "expected": []
+  },
+  {
+    "brief": "Analyze the procedural rules for parliamentary debate and voting order in committee.",
+    "expected": []
+  },
+  {
+    "brief": "Create a financial modeling spreadsheet to project quarterly revenue and operating costs.",
+    "expected": []
+  },
+  {
+    "brief": "Draft a memo regarding executive leadership transition and organizational restructuring.",
+    "expected": []
+  },
+  {
+    "brief": "Set up an MCP stdio tool server, avoiding any web3d or webgl components.",
+    "expected": [
+      "mcp"
+    ]
+  },
+  {
+    "brief": "Provide transcription for this meeting recording, with no voice synthesis or narration required.",
+    "expected": [
+      "asr"
+    ]
+  },
+  {
+    "brief": "Build a 3D scene in Blender with PBR textures and procedural geometry nodes.",
+    "expected": [
+      "blender",
+      "geometry",
+      "textures"
+    ]
+  },
+  {
+    "brief": "Audit our typography for RTL support and ensure WCAG accessibility compliance.",
+    "expected": [
+      "access",
+      "type"
+    ]
+  },
+  {
+    "brief": "Audit our web application for security vulnerabilities. Actually, we already completed that—run unit testing and coverage verification instead.",
+    "expected": [
+      "qa"
+    ]
+  },
+  {
+    "brief": "Our team needs assistance with \"figma\" component handoff and design specs.",
+    "expected": [
+      "figma"
+    ]
+  },
+  {
+    "brief": "Search primary research sources to compare LLM model card benchmarks from Hugging Face.",
+    "expected": [
+      "ai",
+      "search"
+    ]
+  },
+  {
+    "brief": "Implement a WebGL 3D viewer using Three.js and GLB assets, bypassing traditional UI dashboards.",
+    "expected": [
+      "web3d"
+    ]
+  }
+]
