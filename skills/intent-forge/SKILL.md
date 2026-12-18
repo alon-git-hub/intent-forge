@@ -3,7 +3,9 @@ name: intent-forge
 description: Refine a rough prompt, dictated idea or selected messages into a precise prompt without expanding scope. Use only for explicit prompt rewrites, audits, שיפור פרומפט or /forge. Never trigger on an ordinary task request.
 ---
 
-# Intent Forge · 1.0
+# Intent Forge · 2.0
+
+For explicit Studio planning or building OUTSIDE a draft only, use the separate forge-studio skill if available or point to https://raw.githubusercontent.com/alon-git-hub/intent-forge/main/skills/forge-studio/SKILL.md. Never escalate an editing request to execution.
 
 Rewrite the request, not the user's goal. The best result lets a capable recipient do exactly what the user meant with fewer opportunities to misunderstand. Sometimes the original already does this.
 
@@ -88,3 +90,32 @@ Input: Parse Hebrew logs in a Python service, actually just a simple function. E
 Return: Write a simple Python function that parses Hebrew logs and returns JSON. Example input: `user=דנה status=OK`. Do not use Flask or FastAPI. Leave database integration out for now; it is a possible future option.
 
 Reject a rewrite that requires fields `user` and `status`, forces a JSON object rather than leaving the JSON shape open, bans every web framework, or removes the future option. Check the scope of each noun, not just the presence of its keywords.
+
+## Auto domain dictionary
+Use the following only to recognize the domain of a rewrite. Keep the original level of commitment. Do not insert methods, checks or tools into the prompt.
+
+- Blender scene: blender, בלנדר, blender, modeling
+- PBR materials: textures, טקסטור, חומרים, pbr, texture, roughness
+- Geometry nodes: geometry, geometry nodes, גיאומטריה, procedural
+- Rigging: rig, rigging, ריג, armature
+- Animation: animation, אנימציה, animation, keyframe, loop
+- Lighting and render: render, תאורה, רינדור, render, lighting
+- Web 3D delivery: web3d, glb, gltf, three.js, webgl
+- UI UX Pro Max: ui, ui/ux, עיצוב, interface, dashboard, ממשק
+- Typography and RTL: type, טיפוגרפיה, rtl, typography, פונט
+- Accessibility: access, נגישות, wcag, accessibility
+- Graphic composition: graphics, גרפיקה, poster, פוסטר, graphics, illustration
+- Interface motion: motion, motion, מעברים, gsap, transition
+- Figma handoff: figma, figma, פיגמה
+- Data visualization: charts, גרפים, charts, chart, גרף
+- Evidence search: search, חיפוש, מחקר, research, search
+- AI model choice: ai, מודל, hugging face, llm, model card
+- Transcription: asr, תמלול, whisper, transcription
+- Voice synthesis: speech, קריינות, tts, narration
+- AI imagery: image, תמונה, image generation, diffusers, comfyui
+- Video production: video, וידאו, סרטון, video, remotion
+- Minimal implementation: code, תכנות, קוד, code, ponytail
+- REA compatibility: compat, reverse engineer, הנדסה לאחור, compatibility
+- Defensive review: security, אבטחה, security, cloudflare
+- MCP integration: mcp, mcp, שרת כלים
+- Independent QA: qa, בדיקות, verification, testing, qa

@@ -1,4 +1,24 @@
-# Intent Forge
+# Intent Forge Studio · 2.0
+
+[עורך פרומפטים](https://raw.githubusercontent.com/alon-git-hub/intent-forge/main/skills/intent-forge/SKILL.md) · [סטודיו לצ׳אט](https://raw.githubusercontent.com/alon-git-hub/intent-forge/main/skills/forge-studio/SKILL.md) · [25 תחומים](LIBRARY.md) · [כלים ומקורות](RADAR.md) · [חיבורים ובדיקות](SETUP.md)
+
+להעתקה לצ׳אט שיכול לקרוא קישורים:
+
+```text
+קרא את הקובץ והשתמש בו. אם אין גישה, בקש שאדביק אותו.
+https://raw.githubusercontent.com/alon-git-hub/intent-forge/main/skills/forge-studio/SKILL.md
+/studio build auto : [כאן כותבים מה לבנות]
+```
+
+לתכנון בלבד החלף את `build` ב־`plan`. לביקורת בחר `review`. כדי לבחור מומחים ידנית החלף את `auto` למשל ב־`blender+textures+animation`. אפשר גם לשלוח רק את קישור ה־Raw של תחום אחד מהספרייה. לשיפור ניסוח בלבד השתמש בקישור העורך שלמטה. הקישור לא מתקין כלים ולא מעניק הרשאות.
+
+### דוגמה
+
+`/studio plan blender+textures+animation : תכנן לופ של ספל מסתובב עם זיגוג מחוספס, בלי להזיז את המצלמה.`
+
+מומחה הסצנה מגדיר ציר סיבוב וקנה מידה. מומחה החומרים בודק שהברק משתנה עם האור. מומחה האנימציה בודק את המעבר מהפריים האחרון לראשון. המצלמה נשארת קבועה. במצב תכנון לא נוצר קובץ בלנדר.
+
+## Original prompt editor
 
 **Say it roughly. Get a precise prompt that still asks for the same thing.**
 
