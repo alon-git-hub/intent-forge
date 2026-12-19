@@ -15,7 +15,7 @@ Run from your target project with Git and Python 3.11+. Review the source first 
 | Improve a prompt without executing it | [Intent Forge](skills/intent-forge/SKILL.md): auto, literal, organize, reframe, sharpen, voice, concise and audit |
 | Plan, build or review a project | [Forge Studio](skills/forge-studio/SKILL.md): host-mediated specialist work |
 | Extract a visual style from frames | [Visual reference](skills/visual-reference/SKILL.md): measured evidence, estimates and unknowns |
-| Give GameX a precise original game brief | [Game art direction](skills/game-art-direction/SKILL.md): framing, silhouettes, texture scale and controlled repair |
+| Give Gameix a precise original game brief | [Game art direction](skills/game-art-direction/SKILL.md): `/forge game-runtime+reframe+sharpen : brief` compares approved art, animation frames and live gameplay without submitting anything |
 | Transfer a website's design language | [Site art direction](skills/site-art-direction/SKILL.md): layout, type, surfaces and responsive states |
 | Repair a lumpy Blender model | [Model review](skills/model-review/SKILL.md): distinguish shape, topology, shading and material issues |
 

@@ -30,7 +30,8 @@ These are editorial operations, not external dependencies. Explicit modes constr
 
 | Mode | When and how |
 |---|---|
-| `auto` | Route by need: scattered ideas → organize; colloquial mechanism → reframe; observable outcome → sharpen; repetition → concise. Skip any operation that would require guessing. |
+| `auto` | Route by need: game asset vs playable appearance → game-runtime; scattered ideas → organize; colloquial mechanism → reframe; observable outcome → sharpen; repetition → concise. Skip any operation that would require guessing. |
+| `game-runtime` | For a game art prompt, separate the reference, owned artwork and actual playable frame. Translate the requested difference into a visual instruction and tell the builder which source controls each property. Use [game-art-direction](../game-art-direction/SKILL.md) and [visual-reference](../visual-reference/SKILL.md) when available. Never send the draft or launch a build. |
 | `literal` | Preserve supplied quotes, code, paths, examples and data verbatim. Edit surrounding instructions only. When isolating payloads, choose delimiters absent from the payload. Never modify the payload to escape a delimiter. Literal protection applies even in auto. |
 | `organize` | Reassemble fragments into a coherent brief. Distinguish inputs from instructions and alternatives from cumulative steps. Do not convert examples into a checklist. |
 | `reframe` | Translate informal task descriptions or symptom reports into precise domain terms that predict identical behavior, while explicitly retaining concrete observable behavior alongside any unfamiliar term. Consider competing interpretations: if multiple domain terms imply different technical architectures, describe concrete behavior plainly rather than guessing. Never convert rewrites into educational lectures, terminology lists, or tutorials. |
@@ -47,7 +48,17 @@ These are editorial operations, not external dependencies. Explicit modes constr
 - Research and decisions: preserve the actual question, comparison set, source restrictions, time window and whether a recommendation was requested. Do not resolve the question while editing it.
 - Data: distinguish extraction from inference. A sample record is not a schema unless explicitly specified.
 
+For Gameix and other game builders, `game-runtime` can combine with `reframe+sharpen`. Recognize cues like “במשחק זה לא נראה כמו בתמונה” or “הדמות מחליקה”. Preserve the output language. A thumbnail is not a gameplay frame. Resolve conflicting sources per property, not by averaging. If the same defect is visible in the animation source, avoid assuming a runtime scaling bug. Keep the resulting prompt self-contained, without requiring the recipient to install skills.
+
 ## Calibration examples
+
+**game-runtime+reframe+sharpen**
+
+Input: רק תנסח באנגלית: באיור יש לכורה מגפיים רחבים, בהליכה הם נעלמים. לא לשנות מהירות.
+
+Return: Keep the miner’s broad boots from the illustration visible throughout the walk cycle at normal gameplay zoom. Preserve movement speed. Check whether the boots are missing in the source frames or cropped during playback before changing the art.
+
+Avoid: Rebuild a 3D model, assume a specific engine, or change the character’s stats.
 
 **reframe+sharpen**
 
